@@ -1,4 +1,3 @@
-![](https://www.bigbrothers.org.il/wp-content/themes/bigbrother/images/logo.png)
-Big Brothers Big Sisters of Israel
+<img src="https://i.imgur.com/0L826af.png" width="1000" height="200"> 
 
-שלום!
+Big Brothers Big Sisters of Israel
