@@ -19,7 +19,7 @@
     <td>Members failing to finish tasks on time</td>
     <td>80%</td>
     <td>H</td>
-    <td style="background-color:red">1</td>
+    <td style = "background-color:red">1</td>
     <td>Frequently asking members to show progress </td>
   </tr>
 
