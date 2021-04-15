@@ -2,6 +2,7 @@
 
 
   <tr>
+    <th>#</th>
     <th>Sort</th>
     <th>Name</th>
     <th>Description / Impact</th>
@@ -12,6 +13,7 @@
   </tr>
 
   <tr>
+    <td>1</td>
     <td>Team</td>
     <td>Team members problems</td>
     <td>Members failing to finish tasks on time</td>
@@ -22,6 +24,7 @@
   </tr>
 
   <tr>
+    <td>2</td>
     <td>Technological</td>
     <td>Adapting to old unknown code</td>
     <td>Problems adapting to foreign code written by the previous team</td>
@@ -32,6 +35,7 @@
   </tr>
 
    <tr>
+    <td>3</td>
     <td>Organizational</td>
     <td>Additional requests</td>
     <td>Having additional requests from the organization</td>
@@ -42,6 +46,7 @@
    </tr>
 
    <tr>
+    <td>4</td>
     <td>Organizational</td>
     <td>Not agreeing on the implementation</td>
     <td>Having problems agreeing with the organization on the implementation of video calls, etc...</td>
