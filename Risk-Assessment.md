@@ -19,7 +19,7 @@
     <td>Members failing to finish tasks on time</td>
     <td>80%</td>
     <td>H</td>
-    <td style = "background-color:red">1</td>
+    <td><img src ="https://i.imgur.com/xWP6ZWA.png" /></td>
     <td>Frequently asking members to show progress </td>
   </tr>
 
@@ -30,7 +30,7 @@
     <td>Problems adapting to foreign code written by the previous team</td>
     <td>40%</td>
     <td>M</td>
-    <td style="background-color:yellow">3</td>
+    <td><img src ="https://i.imgur.com/2joHic5.png"/></td>
     <td>Accept</td>
   </tr>
 
@@ -41,7 +41,7 @@
     <td>Having additional requests from the organization</td>
     <td>10%</td>
     <td>H</td>
-    <td style="background-color:green">4</td>
+    <td><img src ="https://i.imgur.com/oStlDbk.png" /></td>
     <td>inform the organization about our limited time and resources</td>
    </tr>
 
@@ -52,7 +52,7 @@
     <td>Having problems agreeing with the organization on the implementation of video calls, etc...</td>
     <td>80%</td>
     <td>M</td>
-    <td style="background-color:orange">2</td>
+    <td><img src ="https://i.imgur.com/Q9QwaZb.png" /></td>
     <td>Explain to the organization why we think we have a marginal advantage in our favor and discuss further</td>
    </tr>
   
