@@ -153,13 +153,19 @@
 
   <tr>
     <th>9</th>
-    <th>Test description</th>
-    <th>Pre-Condition</th>
-    <th>Test Steps</th>
-    <th>Test Data (inputs)</th>
-    <th>Expected Results</th>
-    <th>Actual results</th>
-    <th>Pass\Fail</th>
+    <th> טעינה תמונה לפרופיל</th>
+    <th>רישום וכניסה לאפליקציה.</th>
+    <th>
+     1. כניסה לאפליקציה.<br/><br/>
+     2. כניסה לדף הבית.<br/><br/>
+     3. לחיציה על כפתור שנה תמונת פרופיל.<br/><br/>
+     4. בחירת תמונה מהמחשב שלנו.<br/><br/>
+     5. לחיצה על פרסם התמונה.
+    </th>
+    <th>--</th>
+    <th>התמונה תופיע בדף הבית של המשתמש.</th>
+    <th>התמונה כן הופיעה בדף הבית של המשתמש.</th>
+    <th>Pass</th>
   </tr>
 
   <tr>
